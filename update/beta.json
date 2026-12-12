@@ -1,23 +1,23 @@
 {
-  "version": "0.2.0-beta.28",
-  "notes": "## What's Changed\n\n### Features\n\n- **Added Qwen4-35B-A3B** to the model catalog: NVFP4, FP8 and BF16 builds on Windows and Linux (needs engine 0.2.4), MLX 3-, 4- and 6-bit builds on macOS (needs FreeToken-metal 0.0.2)\n- **Added Inkling-2-Mini** to the model catalog on Windows and Linux, with DSpark speculative decoding (needs engine 0.2.4)\n- Added MTP speculative decoding on Windows and Linux for Qwen4-35B-A3B, and for Qwen3.8-Flash-Next and Qwen4-35B-A3B GGUFs (needs engine 0.2.4)\n- Added a KV cache precision launch option to model details on Windows and Linux, storing the cache as FP8 or INT8 (NVFP4 on Qwen4-35B-A3B) to fit more context",
-  "pub_date": "2026-12-05T04:50:40Z",
+  "version": "0.2.0-beta.29",
+  "notes": "## What's Changed\n\n### Features\n\n- **Added DFlash 2 speculative decoding for Qwen4-35B-A3B** on Windows and Linux (needs engine 0.2.5)\n- Changed the Qwen4-35B-A3B NVFP4 build to [FlashML/Qwen4-35B-A3B-NVFP4](https://huggingface.co/FlashML/Qwen4-35B-A3B-NVFP4) (needs engine 0.2.5)\n- Added linear-attention state precision to the KV cache option on Windows and Linux (needs engine 0.2.5)\n- Added embedding placement on Windows and Linux, in RAM by default on GPUs with 12 GB or less\n- Added PLE table placement on Windows and Linux for Qwen4-35B-A3B and Qwen3.8-Flash-Next\n\n### Fixes\n\n- Fixed Qwen4-35B-A3B GGUFs pairing with the Qwen3.6-35B-A3B DFlash draft",
+  "pub_date": "2026-12-12T09:05:32Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3RWc3N4alE2MWNpdjRJRGVxV0NaaWE0aTlsL3RhR1VJUGh2VXlFN0o2eWlYNmNBZy9tbjR3anJJVUVXU0hKV2l6UFY5ZmlzQmJtTUQ4SlcrUnl6OUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2MjEzCWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AteDg2XzY0LkFwcEltYWdlClYwbFhGVmdwdGxDTVY4Q0tXTXMrNVdzdDdIbTlBdGJ3V0NYR1RhMzhvY2t6TkdUWjVXaXc2d01uMHpOeUd2QnVySWRVWVVhbHBrUnJkdXBJeXBCQ0F3PT0K",
-      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.28/freetoken-desktop-x86_64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3BWbVRtVW5VT2dLZ09CdE40dGJMbzNuUVRDdnBwSitKemxHSG8vQjROYlkyZXdzbHpKYWcvdVZtUERDanhKMVFjSDFoTVh1emQ4TnhHbS9MU1V2aFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzExCWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AteDg2XzY0LkFwcEltYWdlClZrOEgwem93WVhianFjSU03UzBpamsrbi9MSjcrUjQxNXdJeG5zTlBNb2hjTkRsVUQzc1pNeTRTTWpCZ1U0Q0czSVVUTXFyOC84R1NibWNKZHlBOUFRPT0K",
+      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.29/freetoken-desktop-x86_64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3ZxckhLZkdQNUJ0Mlp0ZHN6NmVuT2E0cjJFUEdKZ29RVjJ6N2p4UHEvcHVNKy9PZzVPelEzSXh3U2FLdnBsZGRjWkl1eCtneVhIUzJROXNGbXZQVlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2MjE1CWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AtYW1kNjQuZGViCjBWeHMwRStBR0tnQnZDdUR2MVFHN0ZOTW85NXQ1QW1wbC9tc01xckxLbUExblVSVVZnWDh2VFJRb2doV2IwMHJSSHEydExEVXVIU3J3QWFBbGJxMUR3PT0K",
-      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.28/freetoken-desktop-amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3VlZGJyQ1pmYmYwOW5SckJhdTdUMTlJWDNwMG1sNWM3d0dpcTIxYVBxZkRJN2E5MzVBY2NFV3ZGQy9Cak1NblJzUHpiWUxlRVpQWmhTOGNwNXRQaEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzEyCWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AtYW1kNjQuZGViCld2T0dRQndCaXNsb2dyemtjN2dTNDN4Z05HSVVrSWNzZjkrb2FjRUVCSE52djNMbWF3b29pZHpVNjJ5cEQ5d3BPZ2FiOVQvUGJjbVFwd3ExSkNtekFBPT0K",
+      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.29/freetoken-desktop-amd64.deb"
     },
     "linux-x86_64-pacman": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS2hrSDk1Tmh4cFQvZFpteWhFZmw1ODYxaS9XMDRrZ1FLY3hHZVZaWFNzNmp3L0lPbXZsRmZlVTk2TUhxUFo1ejNQTkEwYjMrcGtEb3NVbkVjYldCVmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2MjE1CWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AteDg2XzY0LnBrZy50YXIuenN0CnJjblFMT1BySUtickVWOENHOGE0QkxyVjlMMFVqai9GUWpTT29TenVGdStTTmErU29SVUl0MXorL1pqdnJzcWhWVytnSkdBMVpRek5JUUhZa2liYkJ3PT0K",
-      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.28/freetoken-desktop-x86_64.pkg.tar.zst"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS2prL1A2ZEtYNm4xM3BBN05tUTRLT0t6RzBNWUdQOTlrNUVPSHpGbzJWZWtiYUp3Q1Yzck9kcS9lVGFpVXM4TmhpczRHYlR2WEkrVi9LZHM0OURqSVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzEyCWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AteDg2XzY0LnBrZy50YXIuenN0Cm9MRXlXTi9RWkEwN0Z2RFBmUStDZ1ZadzMyMDAxTTNHL1JMZ0NLUit2TGhJU1phUWs3QWE4M3hEa1FmS0xOdldIUUIyUnpEZWhlTlpWUzNDckdQUENBPT0K",
+      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.29/freetoken-desktop-x86_64.pkg.tar.zst"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS2pPQ29EdDh0bHVRb3BVQnZySk9XWFU1SWV3Rkw5akNXU0czV25WR2MzVlllOHB5U1pnakxPMjhZUll6QWRyVk0vMVFRYmp6UVJDMW1IeHE2eGlJaHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2MjE0CWZpbGU6RnJlZVRva2VuLVNldHVwLXdpbi14NjQuZXhlCjMzd2JhRms5eWxwdmJQbXRaYk9wM1BWb2pVOGlGenVjVGE4QzJDaDRoV3ZmaWpXN2NQN2M4TzEzbGtSdFVaQU45WHY4QituUzhnQmszaUpJZmxjS0RRPT0K",
-      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.28/FreeToken-Setup-win-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3BJYkI5OGlMenF1MFdIRU9lVkl4OHRPdmtjMW9EMGQwWUt5RWxvaER1MWlXbnJabG4weXlNeDN1YVRvSlhQaGtQR0QvcUJ5TmhuUjRIREVRejAwMncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzExCWZpbGU6RnJlZVRva2VuLVNldHVwLXdpbi14NjQuZXhlClk3TGowcmtWUXpEbnl3V0cvVVoyL3MzSFJIc3BTeSsxbUUrd2xtcGZ4ZHk3UkZkNUVFdDh5ZU9aTmVMK3phdS9VcjJMdEFvNnBFcm5FL1ZFSnNnaUFBPT0K",
+      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.29/FreeToken-Setup-win-x64.exe"
     }
   }
 }

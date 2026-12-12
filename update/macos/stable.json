@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0-beta.28",
-  "notes": "## What's Changed\n\n### Features\n\n- **Added Qwen4-35B-A3B** to the model catalog: NVFP4, FP8 and BF16 builds on Windows and Linux (needs engine 0.2.4), MLX 3-, 4- and 6-bit builds on macOS (needs FreeToken-metal 0.0.2)\n- **Added Inkling-2-Mini** to the model catalog on Windows and Linux, with DSpark speculative decoding (needs engine 0.2.4)\n- Added MTP speculative decoding on Windows and Linux for Qwen4-35B-A3B, and for Qwen3.8-Flash-Next and Qwen4-35B-A3B GGUFs (needs engine 0.2.4)\n- Added a KV cache precision launch option to model details on Windows and Linux, storing the cache as FP8 or INT8 (NVFP4 on Qwen4-35B-A3B) to fit more context",
-  "pub_date": "2026-12-05T04:50:40Z",
+  "version": "0.2.0-beta.29",
+  "notes": "## What's Changed\n\n### Features\n\n- **Added DFlash 2 speculative decoding for Qwen4-35B-A3B** on Windows and Linux (needs engine 0.2.5)\n- Changed the Qwen4-35B-A3B NVFP4 build to [FlashML/Qwen4-35B-A3B-NVFP4](https://huggingface.co/FlashML/Qwen4-35B-A3B-NVFP4) (needs engine 0.2.5)\n- Added linear-attention state precision to the KV cache option on Windows and Linux (needs engine 0.2.5)\n- Added embedding placement on Windows and Linux, in RAM by default on GPUs with 12 GB or less\n- Added PLE table placement on Windows and Linux for Qwen4-35B-A3B and Qwen3.8-Flash-Next\n\n### Fixes\n\n- Fixed Qwen4-35B-A3B GGUFs pairing with the Qwen3.6-35B-A3B DFlash draft",
+  "pub_date": "2026-12-12T09:05:32Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS280d0loR3NCV2M4a0NjLzdXdm5CeThwd2dHR0JHSm5KcmxmUFlTTlgwbUtDRXVndnBRbUlMQUlSMDdrVFBIVy9NSEt4QllXUVlubVVGQlRIbGd2bnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2MjE2CWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AtYWFyY2g2NC5hcHAudGFyLmd6CmQ3NU95bmowb2NaS0FoTVlMWkJGNFN4MlZWbHZFSWU2SXBXY1JCZ0IxaU5RRDFBNzdLUnJDUHFNY056ZEJTVXNmNHdkUDJlNU8wQkdkaWs5U01aTkJnPT0K",
-      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.28/freetoken-desktop-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQU1YOWYvbExrS3NJUGpOaHFicFIvT2I3aEcvdUs4OVhsNWFtU0FocndwaDNjQ0hTMi9KUldRZm1sMXNWdHk4L2xzU2tGeWtkcXhqb0hNd1dvZGxYVzlVaXJCMTBnb1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzEzCWZpbGU6ZnJlZXRva2VuLWRlc2t0b3AtYWFyY2g2NC5hcHAudGFyLmd6ClR4UVFkL1l2QWVkQzhyMzd0bnk5OXpUZGRpM01FOEs5cTlWTUswMDVrcUhFTjZVVGpJMXlmZDdxY1pSa1RvYllDQVdTUDN1Z1lSV0Z6Q1dLK1JpTkRnPT0K",
+      "url": "https://github.com/FlashML-org/FreeToken-Web/releases/download/v0.2.0-beta.29/freetoken-desktop-aarch64.app.tar.gz"
     }
   }
 }
